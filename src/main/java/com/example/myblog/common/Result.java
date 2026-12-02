@@ -1,0 +1,44 @@
+package com.example.myblog.common;
+
+public class Result<T> {
+    private int code;
+    private String message;
+    private T data;
+    public static <T>Result<T>success(T data){
+        Result<T>r=new Result<>();
+        r.code=0;
+        r.message="success";
+        r.data=data;
+        return r;
+    }
+    public static <T>Result<T>fail(String message){
+        Result<T>r=new Result<>();
+        r.code=1;
+        r.message="查不到";
+        return r;
+    }
+
+    public String getMessage() {
+        return message;
+    }
+
+    public void setMessage(String message) {
+        this.message = message;
+    }
+
+    public int getCode() {
+        return code;
+    }
+
+    public void setCode(int code) {
+        this.code = code;
+    }
+
+    public T getData() {
+        return data;
+    }
+
+    public void setData(T data) {
+        this.data = data;
+    }
+}
