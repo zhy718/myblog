@@ -10,3 +10,4 @@ public class HealthController {
         return Result.success("服务器运行正常");
     }
 }
+.
