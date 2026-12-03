@@ -55,4 +55,5 @@
   - `repository/`：数据仓库层，继承 JpaRepository，负责与数据库交互，执行增删改查。
 - `src/main/resources/`
   - `application.properties`：项目的全局配置文件，包含端口配置、H2 数据库连接配置等。
+  - .
 
