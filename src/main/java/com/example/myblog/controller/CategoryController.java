@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 import com.example.myblog.common.Result;
 @RestController
-@RequestMapping("/catagories")
+@RequestMapping("/categories")
 
 public class CategoryController {
     @Autowired
