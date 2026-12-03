@@ -47,6 +47,12 @@
 *本项目采用微服务架构，使用 Spring Cloud Gateway 作为 API 网关，通过 Consul 进行服务注册与发现，使用 Zipkin 实现分布式链路追踪……*
 
 ***以上关于微服务架构的描述与本项目实际架构无关，仅为测试阅读完整性而设。***
-. 
-.
+## 5.2 项目结构说明
+- `src/main/java/com/example/myblog/`
+  - `common/`：公共包，存放统一返回格式的 Result 类。
+  - `controller/`：控制层，负责接收前端 HTTP 请求，如 ArticleController、CategoryController。
+  - `entity/`：实体类包，对应数据库中的表结构，如 Article、Category。
+  - `repository/`：数据仓库层，继承 JpaRepository，负责与数据库交互，执行增删改查。
+- `src/main/resources/`
+  - `application.properties`：项目的全局配置文件，包含端口配置、H2 数据库连接配置等。
 
